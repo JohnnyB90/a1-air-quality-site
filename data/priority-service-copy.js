@@ -1,6 +1,14 @@
 // Focused improvements based on Search Console demand, October 26, 2026.
 // These describe offered services, not claimed past jobs or unverified credentials.
 module.exports = {
+  'spartanburg-sc/mold': {
+    title: 'Independent Mold Testing in Spartanburg, SC',
+    description: 'Request independent mold testing in Spartanburg, SC. Compare what a quote covers, including the visit, any proposed samples, lab fees and how results are explained.',
+    faqs: [
+      ['What should a mold testing quote in Spartanburg include?', 'Ask which rooms the visit covers and what question each proposed sample would answer. If sampling is recommended, check how many samples and which lab fees the quote includes. Ask whether the written report will identify the sample locations, explain the results and list any areas the visit could not cover. A1 provides testing and consultation independently of mold removal or repairs.'],
+      ['When can I schedule a visit and when will I get results?', 'Ask about the next available visit and the expected date for findings separately. Give A1 the address, affected rooms, access times and any decision deadline. If lab analysis is part of the scope, confirm its timing before you book.']
+    ]
+  },
   'anderson-sc/indoor-air-quality': {
     description: 'Investigate recurring odors or indoor air concerns in an Anderson home, shop or workplace. Ask A1 which rooms to assess and when measurements would be useful.',
     coverageHeading: 'What Indoor Air Quality Testing Covers',

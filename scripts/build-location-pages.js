@@ -159,8 +159,8 @@ ${nearbyLinks(location)}
     const original = type === 'asbestos' || type === 'mold';
     const section = original ? {heading: entry[type][0], brief: plans[slug][isAsbestos ? 0 : 1], preparation: entry[type][1], faq: entry[type].slice(2)} : additional[slug][type];
     const file = servicePath(slug,type).slice(1);
-    const title = `${labels[type]} in ${city}, ${state.toUpperCase()}`;
     const focused = priorityCopy[`${slug}/${type}`];
+    const title = focused?.title || `${labels[type]} in ${city}, ${state.toUpperCase()}`;
     const description = focused?.description || `${labels[type]} in ${city}, ${state.toUpperCase()}. Independent testing and consultation for your property or project. Call A1 to discuss options and a quote.`;
     const timing = original ? turnaround : guides[type].timing;
     const limitation = original ? (isAsbestos ? 'Leave suspect materials undisturbed while arranging professional evaluation. A sample result describes its documented material and scope.' : 'A mold investigation considers moisture history and accessible conditions. Sampling is selected for a defined question; an air sample alone does not describe an entire building.') : guides[type].limitation;

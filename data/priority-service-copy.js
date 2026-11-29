@@ -1,6 +1,12 @@
 // Focused improvements based on Search Console demand, October 26, 2026.
 // These describe offered services, not claimed past jobs or unverified credentials.
 module.exports = {
+  'greenville-sc/asbestos': {
+    coverageReference: {
+      url: '/blog/do-i-need-asbestos-testing-before-renovation.html',
+      label: 'South Carolina asbestos inspection guide for renovation projects'
+    }
+  },
   'spartanburg-sc/mold': {
     title: 'Independent Mold Testing in Spartanburg, SC',
     description: 'Request independent mold testing in Spartanburg, SC. Compare what a quote covers, including the visit, any proposed samples, lab fees and how results are explained.',

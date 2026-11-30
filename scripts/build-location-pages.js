@@ -66,7 +66,7 @@ function faqMarkup(faqs) {
   return `<section class="faq-section section-pad"><div class="container"><div class="section-header"><h2>Frequently asked questions</h2></div><div class="faq-list">${faqs.map(([question, answer]) => `<div class="faq-item"><button class="faq-question">${esc(question)}<span class="icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">${esc(answer)}</div></div></div>`).join('\n')}</div></div></section>`;
 }
 
-function page({title, description, file, city, slug, service, body, faqs}) {
+function page({title, description, file, city, slug, service, body, faqs, ctaHeading = `Discuss your ${city} property`}) {
   const url = config.url + '/' + file;
   const state = slug.slice(-2);
   const crumb = [{name: 'Home', item: config.url + '/'}, {name: 'Service Areas', item: config.url + '/service-areas.html'}, {name: `${city}, ${state.toUpperCase()}`, item: config.url + overviewPath(slug)}];
@@ -89,7 +89,7 @@ function page({title, description, file, city, slug, service, body, faqs}) {
   const main = `<main id="main-content" tabindex="-1"><section class="page-hero"><div class="container"><div class="breadcrumb">${breadcrumbs}</div><h1>${esc(title)}</h1><p>${esc(description)}</p><div class="location-actions"><a href="${service ? '#request-testing' : '/contact.html'}" class="btn btn-primary">Request a testing quote</a><a href="tel:+18646192092" class="btn location-call">Call (864) 619-2092</a></div></div></section>
 ${body}
 ${faqMarkup(faqs)}
-<section class="cta-section"><div class="container"><h2>Discuss your ${esc(city)} property</h2><p>Call for a free phone consultation, current availability, and a testing scope suited to your project.</p><div class="cta-buttons"><a href="tel:+18646192092" class="btn btn-phone btn-lg">Call (864) 619-2092</a><a href="${service ? '#request-testing' : '/contact.html'}" class="btn btn-gold btn-lg">Request a consultation</a></div></div></section></main>`;
+<section class="cta-section"><div class="container"><h2>${esc(ctaHeading)}</h2><p>Call for a free phone consultation, current availability, and a testing scope suited to your project.</p><div class="cta-buttons"><a href="tel:+18646192092" class="btn btn-phone btn-lg">Call (864) 619-2092</a><a href="${service ? '#request-testing' : '/contact.html'}" class="btn btn-gold btn-lg">Request a consultation</a></div></div></section></main>`;
   html = html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => main);
   return html.replace('</head>', schemas.map(s => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n') + '\n</head>');
 }
@@ -174,7 +174,7 @@ ${original ? `<details class="location-detail"><summary>Local property project r
 <h2>Results and follow-up</h2><p>${esc(timing)}</p><p>A1 provides testing and consultation independently of removal or remediation. <a href="/understanding-your-testing-report.html">Understanding your testing report</a>.</p>
 <nav class="service-callout" aria-label="Related testing information"><h2>More services in ${esc(city)}</h2><ul><li><a href="${overviewPath(slug)}">All testing services in ${esc(city)}</a></li>${serviceLinks(slug, type)}<li><a href="/service-areas.html">All service areas</a></li></ul></nav>
 </div><aside><section class="sidebar-card sidebar-form" id="request-testing"><h2>Request ${esc(labels[type].toLowerCase())}</h2><p>Tell us about your ${esc(city)} property. We will confirm the quote, scope, access, and scheduling.</p><form></form></section>${office(slug)}${isAsbestos && state==='tn' ? `<section class="sidebar-card"><h2>Tennessee inspector information</h2><p>TDEC listed Dallas Gunn as an Active asbestos inspector as of November 30, 2026, with an expiration date of January 20, 2027.</p><a href="${esc(tdecUrl)}" target="_blank" rel="noopener">Verify Dallas Gunn in the TDEC registry</a></section>` : ''}<section class="sidebar-card sidebar-cta"><h2>Prefer to call?</h2><a class="phone-big" href="tel:+18646192092">(864) 619-2092</a><p>Free phone consultation. Testing is arranged at your property.</p></section></aside></div></section>`;
-    write(file, page({title, description, file, city, slug, service: type, body, faqs:[...(focused?.faqs || []), section.faq]}));
+    write(file, page({title, description, file, city, slug, service: type, body, faqs:[...(focused?.faqs || []), section.faq], ctaHeading: focused?.ctaHeading}));
   }
 }
 

@@ -48,6 +48,10 @@ module.exports = {
     ]
   },
   'knoxville-tn/asbestos': {
+    coverageReference: {
+      url: 'https://www.knoxcounty.org/airquality/asbestos.php',
+      label: 'Check Knox County asbestos guidance for renovation and demolition projects'
+    },
     description: 'Planning a renovation in Knoxville, TN? A1 can inspect suspect building materials and arrange asbestos sampling before work begins. Request a testing quote.',
     coverageHeading: 'What Asbestos Testing Covers',
     localContextHeading: 'Knoxville Project Planning for Asbestos Inspections'
@@ -99,6 +103,7 @@ module.exports = {
     heading: 'Which indoor air quality services does A1 offer in Greer?',
     intro: 'If an indoor-air concern keeps returning, A1 can help you investigate the property before deciding what to change. We offer independent air quality testing and consultation in Greer, with the visit and selected tests based on your building and the question you need answered.',
     sections: [
+      ['What to ask for in a home testing quote', '<p>Ask which rooms A1 would assess, which measurements are proposed and what the written report will cover. For a suspected chemical odor, ask which volatile organic compounds (VOCs) the proposed method can identify. A general air-quality reading does not measure every compound. <a href="/locations/greer-sc/radon-testing.html">Radon testing in Greer</a> uses a separate measurement.</p><p>If samples will go to a laboratory, ask how many are included in the price and whether the report will identify each sample location, explain the findings and record any areas that could not be assessed. The <a href="/blog/home-air-quality-testing-near-me-with-laboratory-analysis.html">guide to comparing laboratory testing proposals</a> shows how to compare those details before booking.</p>'],
       ['When the concern follows heating or cooling changes', '<p>An odor first noticed after HVAC work, a condensate leak or a change in room use needs context. A1 can review the timing and accessible conditions, then discuss measurements or samples suited to the concern. We do not assume that the equipment is the cause simply because work occurred recently.</p><p>Tell us whether the concern appears when the system runs, in one room or throughout the property. If water damage or suspected growth is involved, <a href="/locations/greer-sc/mold-testing.html">mold testing in Greer</a> may be the more relevant starting point.</p>'],
       ['Existing rooms and additions can need different attention', '<p>A room in an addition may have different finishes, use and ventilation from the original building. For a Greer home or business expansion, A1 can discuss the affected spaces individually and explain what the proposed inspection covers. A result from one room should not be treated as a finding for every other room.</p><p>For an occupied workplace or project involving tenant access and construction phases, review <a href="/locations/greer-sc/commercial-industrial-testing.html">Greer commercial environmental testing</a>. Material concerns before demolition or remodeling can be discussed separately from an air-quality investigation.</p>'],
       ['Book a visit around the property and the concern', '<p>You do not need to know which test to order before calling. Share the address, what you have noticed and your preferred timing. A1 will confirm the inspection scope, access, pricing and availability. For another nearby property, see <a href="/locations/taylors-sc/indoor-air-quality-testing.html">Taylors air quality testing</a> or <a href="/locations/greenville-sc/indoor-air-quality-testing.html">Greenville air quality testing</a>.</p>']
@@ -125,6 +130,15 @@ module.exports = {
       ['Can an earlier test from another rental unit cover mine?', 'Do not assume so. Share the complete earlier report and identify the materials and units included in the current work. A1 can discuss what that report establishes and whether further inspection is appropriate.']
     ]
   },
+  'greenville-nc/radon': {
+    coverageReference: {
+      url: 'https://www.epa.gov/radon/radon-standards-practice',
+      label: 'EPA guidance on radon measurement in commercial and mixed-use buildings'
+    },
+    faqs: [
+      ['How should I plan radon testing for a commercial property in Greenville, NC?', 'Share the building use, floor plans, occupied rooms, tenant access hours and any requirements from the person requesting the report. Before scheduling, confirm which spaces the measurement will cover, the monitoring period and who will receive the findings. A1 offers independent testing and consultation. A contractor who installs a radon reduction system handles a separate part of the project.']
+    ]
+  },
   'athens-ga/mold': {
     description: 'Mold testing and moisture investigations in Athens, GA for homes, rentals and businesses. Get independent advice about odors, leaks and sampling options.',
     heading: 'Independent mold testing for your Athens property',
@@ -147,12 +161,13 @@ module.exports = {
     sections: [
       ['Different rooms can need different questions', '<p>In a shared rental, a bathroom moisture concern and a bedroom odor may have different histories. A1 can review observations room by room and discuss which areas and measurements to include. Cleaning, recent decorating, vacancy periods and ventilation changes can all be relevant to planning the visit.</p><p><a href="https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality" target="_blank" rel="noopener">EPA: ventilation and indoor air quality</a></p><p>If a leak or suspected growth is the main issue, explore <a href="/locations/athens-ga/mold-testing.html">Athens mold testing</a>. A concern about materials before renovation belongs in a separate <a href="/locations/athens-ga/asbestos-testing.html">asbestos testing</a> discussion.</p>'],
       ['Homes, rentals and occupied workplaces', '<p>Homeowners can discuss a single property concern. Rental owners can arrange access around tenants and maintenance. Businesses can identify affected rooms, shared areas and operating hours. The inspection scope should reflect the property involved rather than treating one result as representative of unrelated buildings or units.</p><p>For multiple properties or a tenant-space project, see <a href="/locations/athens-ga/commercial-industrial-testing.html">commercial and rental-property testing in Athens</a>.</p>'],
-      ['Start with a conversation about the property', '<p>Tell A1 what you have noticed, the location and when you need help. You can request a quote without choosing a testing package first. We will discuss scope, access, availability and reporting before you book. An environmental test investigates the property; it does not diagnose an individual health condition.</p>']
+      ['Start with a conversation about the property', '<p>Tell A1 what you have noticed, the location and when you need help. You can request a quote without choosing a testing package first. We will discuss scope, access, availability and reporting before you book. An environmental test investigates the property; it does not diagnose an individual health condition.</p><p>Testing visits are arranged at your Athens property. See <a href="/contact.html">A1’s business contact information</a> for the business contact address and office hours.</p>']
     ],
     faqs: [
+      ['What should we ask to see in the report for a shared Athens rental?', 'If a tenant notices an odor only in the evening, ask the inspector to distinguish that observation from what was measured during the visit. Request the room, date and conditions for each finding, along with any rooms the inspector could not enter. This gives the tenant and property manager a common record when they discuss follow-up.'],
       ['Is mold testing the same as indoor air quality testing?', 'Mold testing addresses a particular moisture or suspected-growth question. Indoor air quality investigations can address other concerns as well. Explain the issue so A1 can discuss which scope is appropriate.'],
       ['Can one visit cover several Athens rental units?', 'Discuss the addresses, units, concerns and access with A1. Each area included in the assignment must be identified, and a finding from one unit should not be assumed to cover the others.'],
-      ['How do I get an air-testing quote for Athens?', 'Call (864) 619-2092 or use the request form with the property location, concern and timing. A1 will discuss the proposed work, samples if needed and scheduling before confirming the quote.']
+      ['How do I get an air-testing quote for Athens?', 'Call (864) 619-2092 Monday through Friday, 8 a.m. to 5 p.m. Eastern, or use the request form with the property location, concern and preferred timing. A1 will discuss the proposed work, any samples and the visit schedule before confirming the quote.']
     ]
   },
   'athens-ga/lead': {

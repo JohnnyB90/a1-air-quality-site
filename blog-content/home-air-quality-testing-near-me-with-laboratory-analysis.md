@@ -1,7 +1,7 @@
 ---
 title: "Hiring a Home Air Quality Tester When You Need Laboratory Analysis"
 description: "Compare home air testing proposals by the question, sample locations, lab method and written report. See what to confirm before booking a local inspection."
-date: "2026-11-24"
+date: "2026-11-30"
 image: "/images/blog/whatisindoorairqualitytesting-720.webp"
 imageAlt: "Equipment used to measure indoor air quality"
 sources:

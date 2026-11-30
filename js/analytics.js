@@ -53,11 +53,16 @@
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     };
-    // Only our four known profile campaigns are passed to Analytics.
+    // Pass only recognized campaign values without exposing the landing query string.
     const query = new URLSearchParams(location.search);
     const profile = query.get('utm_content');
     if (query.get('utm_source') === 'google' && query.get('utm_medium') === 'organic' && query.get('utm_campaign') === 'gbp' && ['spartanburg', 'piedmont', 'summerville', 'charlotte'].includes(profile)) {
       Object.assign(params, {campaign_source: 'google', campaign_medium: 'organic', campaign_name: 'gbp', campaign_content: profile});
+    } else if (!cleanReferrer && query.getAll('utm_source').length === 1 && query.get('utm_source') === 'chatgpt.com' &&
+               (!query.has('utm_medium') || (query.getAll('utm_medium').length === 1 && query.get('utm_medium') === 'referral'))) {
+      // ChatGPT Search tags its outbound links, even when the browser supplies no referrer.
+      params.campaign_source = 'chatgpt.com';
+      params.campaign_medium = 'referral';
     }
     gtag('config', measurementId, params);
     event('page_view', {page_location: cleanLocation, page_referrer: cleanReferrer, page_title: document.title});

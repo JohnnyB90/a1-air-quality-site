@@ -137,7 +137,7 @@ module.exports = {
   },
   'commercial-indoor-air-quality-testing-requirements': {
     service: 'commercial-industrial',
-    updated: '2026-10-26',
+    updated: '2026-11-30',
     description: 'Define commercial indoor-air testing by the building concern, project requirements, access, and intended use of the report.',
     answer: 'Commercial indoor-air testing should answer a defined building or workplace question. It does not automatically certify a property as safe or compliant with every standard. Provide any required methods, qualifications, and acceptance criteria before the testing scope is agreed.',
     sections: [
@@ -148,6 +148,7 @@ module.exports = {
       ['Make the report useful to the decision-maker', '<p>Confirm who will use the report and why. Useful documentation connects the inspected areas, observations or samples, findings, and limitations to the agreed question. Any conclusion about clearance or compliance needs the applicable project criteria, not a generic statement that testing was completed.</p><p>A1 provides <a href="/services/commercial-industrial-testing.html">commercial and industrial environmental testing</a> independently of removal or remediation. Discuss the property, work area, and deadline to confirm the services and qualifications appropriate to the assignment.</p>']
     ],
     faqs: [
+      ['How can a facilities manager compare two air-testing quotes for the same building?', 'Give both providers the same floor plan, the rooms where the concern occurs, and the times people use them. Ask each to identify the rooms and visits included, what will be measured on site, which samples go to a lab, and whether the price includes interpretation and a written report. If one quote covers a single suite while the other includes common areas or an after-hours visit, ask for those costs separately before comparing totals.'],
       ['Does an IAQ report automatically clear a building for occupancy?', 'No. A report documents the work performed. Any clearance purpose needs agreed acceptance criteria, appropriate qualifications, and a scope suited to that project.'],
       ['Can an office-air check replace a process exposure assessment?', 'Do not assume that it can. Describe the process, substance, task, and applicable requirements so the needed discipline and scope can be confirmed.'],
       ['Can testing be arranged in an occupied business?', 'Discuss operating hours, access restrictions, and the concern before booking. The inspection conditions need to answer the question, with occupied and inaccessible areas identified.']

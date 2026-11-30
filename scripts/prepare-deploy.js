@@ -22,4 +22,5 @@ for (const file of [...publicFiles(), '_redirects', 'robots.txt', 'sitemap.xml',
 for (const directory of ['css', 'js', 'fonts', 'images', 'downloads', 'admin']) {
   fs.cpSync(path.join(ROOT, directory), path.join(DEST, directory), {recursive: true});
 }
+require('./build-resource-index')(DEST, require('../data/service-articles'));
 console.log(`Prepared dist with ${publicFiles().length} public pages, website assets, downloads and CMS access.`);

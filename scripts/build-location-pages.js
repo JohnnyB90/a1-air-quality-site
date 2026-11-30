@@ -53,7 +53,7 @@ function managed(html, key, body, insert) {
 
 function credential(state) {
   if (state !== 'tn') return '';
-  return `<section class="service-callout"><h2>Tennessee asbestos inspector information</h2><p>The Tennessee Department of Environment and Conservation registry lists <strong>Dallas Gunn</strong> as an <strong>Active asbestos inspector</strong>, with an expiration date of <strong>January 20, 2027</strong>. Registry entry checked October 12, 2026.</p><p><a href="${esc(tdecUrl)}" target="_blank" rel="noopener">Check the TDEC asbestos inspector registry</a> and search for Dallas Gunn. This entry describes the individual inspector’s discipline and status. Discuss the credentials and project requirements applicable to your work before scheduling.</p></section>`;
+  return `<section class="service-callout"><h2>Tennessee asbestos inspector information</h2><p>The Tennessee Department of Environment and Conservation registry listed <strong>Dallas Gunn</strong> as an <strong>Active asbestos inspector</strong> as of November 30, 2026, with an expiration date of <strong>January 20, 2027</strong>.</p><p><a href="${esc(tdecUrl)}" target="_blank" rel="noopener">Check the TDEC asbestos inspector registry</a> and search for Dallas Gunn. This entry describes the individual inspector’s discipline and status. Discuss the credentials and project requirements applicable to your work before scheduling.</p></section>`;
 }
 
 function office(slug) {
@@ -116,6 +116,9 @@ function serviceLinks(slug, current) {
 }
 
 function nearbyLinks(location) {
+  if (location.nearby.length === 0) {
+    return '<nav aria-label="Service area directory"><h2>Service area directory</h2><p><a href="/service-areas.html">Browse all service areas</a></p></nav>';
+  }
   return `<nav aria-label="Nearby service areas"><h2>Nearby service areas</h2><ul>${location.nearby.map(slug => {
     const other = locations.find(l => l.slug === slug);
     if (!other) throw new Error(`Unknown nearby city ${slug} on ${location.slug}`);
@@ -131,8 +134,8 @@ for (const location of locations) {
     if (!Array.isArray(section) || section.length !== 4 || section[1].length !== 3 || section.some(v => !v)) throw new Error(`Incomplete ${slug} ${key} editorial brief`);
   }
   if (!entry.local || !entry.air || !/^https:\/\//.test(entry.source?.[1])) throw new Error(`Incomplete local source for ${slug}`);
-  const title = `Asbestos, Mold & Air Quality Testing in ${city}, ${state.toUpperCase()}`;
   const overviewCopy = priorityCopy[`${slug}/overview`];
+  const title = overviewCopy?.title || `Asbestos, Mold & Air Quality Testing in ${city}, ${state.toUpperCase()}`;
   const description = overviewCopy?.description || `Independent testing for ${city}, ${state.toUpperCase()} homes and businesses. Asbestos, mold, indoor air, lead, radon, and commercial services. Call A1 for a quote.`;
   const body = `<section class="section-pad location-intro"><div class="container"><div class="reading-width"><h2>Answers for your ${esc(city)} property</h2><p>${esc(landingCopy[slug])}</p></div>
 <div class="section-header location-services-heading"><h2>Choose the testing you need</h2><p>Explore a service or call us if you are unsure where to start.</p></div>
@@ -156,8 +159,8 @@ ${nearbyLinks(location)}
     const original = type === 'asbestos' || type === 'mold';
     const section = original ? {heading: entry[type][0], brief: plans[slug][isAsbestos ? 0 : 1], preparation: entry[type][1], faq: entry[type].slice(2)} : additional[slug][type];
     const file = servicePath(slug,type).slice(1);
-    const title = `${labels[type]} in ${city}, ${state.toUpperCase()}`;
     const focused = priorityCopy[`${slug}/${type}`];
+    const title = focused?.title || `${labels[type]} in ${city}, ${state.toUpperCase()}`;
     const description = focused?.description || `${labels[type]} in ${city}, ${state.toUpperCase()}. Independent testing and consultation for your property or project. Call A1 to discuss options and a quote.`;
     const timing = original ? turnaround : guides[type].timing;
     const limitation = original ? (isAsbestos ? 'Leave suspect materials undisturbed while arranging professional evaluation. A sample result describes its documented material and scope.' : 'A mold investigation considers moisture history and accessible conditions. Sampling is selected for a defined question; an air sample alone does not describe an entire building.') : guides[type].limitation;
@@ -167,10 +170,10 @@ ${focused?.sections ? focused.sections.map(([heading, content]) => `<h2>${esc(he
 <p><a class="btn btn-primary" href="#request-testing">Discuss your ${esc(city)} property</a></p>
 <details class="location-detail"><summary>What helps us quote this project?</summary><ul>${section.preparation.map(item => `<li>${esc(item)}</li>`).join('')}</ul></details>
 ${original ? `<details class="location-detail"><summary>Local property project resources</summary>${localContext(entry, city, focused?.localContextHeading)}</details>` : ''}
-<h2>${esc(focused?.coverageHeading || 'What the testing covers')}</h2><p>${esc(limitation)}</p>${focused?.coverageReference ? `<p><a href="${esc(focused.coverageReference.url)}" target="_blank" rel="noopener">${esc(focused.coverageReference.label)}</a></p>` : ''}<p><a href="/services/${type}-testing.html">Explore the ${esc(labels[type].toLowerCase())} service and common questions</a>.</p>
+<h2>${esc(focused?.coverageHeading || 'What the testing covers')}</h2><p>${esc(limitation)}</p>${focused?.coverageReference ? `<p><a href="${esc(focused.coverageReference.url)}"${focused.coverageReference.url.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${esc(focused.coverageReference.label)}</a></p>` : ''}<p><a href="/services/${type}-testing.html">Explore the ${esc(labels[type].toLowerCase())} service and common questions</a>.</p>
 <h2>Results and follow-up</h2><p>${esc(timing)}</p><p>A1 provides testing and consultation independently of removal or remediation. <a href="/understanding-your-testing-report.html">Understanding your testing report</a>.</p>
 <nav class="service-callout" aria-label="Related testing information"><h2>More services in ${esc(city)}</h2><ul><li><a href="${overviewPath(slug)}">All testing services in ${esc(city)}</a></li>${serviceLinks(slug, type)}<li><a href="/service-areas.html">All service areas</a></li></ul></nav>
-</div><aside><section class="sidebar-card sidebar-form" id="request-testing"><h2>Request ${esc(labels[type].toLowerCase())}</h2><p>Tell us about your ${esc(city)} property. We will confirm the quote, scope, access, and scheduling.</p><form></form></section>${office(slug)}${isAsbestos && state==='tn' ? `<section class="sidebar-card"><h2>Tennessee inspector information</h2><p>TDEC lists Dallas Gunn as an Active asbestos inspector through January 20, 2027. Entry checked October 12, 2026.</p><a href="${esc(tdecUrl)}" target="_blank" rel="noopener">Verify Dallas Gunn in the TDEC registry</a></section>` : ''}<section class="sidebar-card sidebar-cta"><h2>Prefer to call?</h2><a class="phone-big" href="tel:+18646192092">(864) 619-2092</a><p>Free phone consultation. Testing is arranged at your property.</p></section></aside></div></section>`;
+</div><aside><section class="sidebar-card sidebar-form" id="request-testing"><h2>Request ${esc(labels[type].toLowerCase())}</h2><p>Tell us about your ${esc(city)} property. We will confirm the quote, scope, access, and scheduling.</p><form></form></section>${office(slug)}${isAsbestos && state==='tn' ? `<section class="sidebar-card"><h2>Tennessee inspector information</h2><p>TDEC listed Dallas Gunn as an Active asbestos inspector as of November 30, 2026, with an expiration date of January 20, 2027.</p><a href="${esc(tdecUrl)}" target="_blank" rel="noopener">Verify Dallas Gunn in the TDEC registry</a></section>` : ''}<section class="sidebar-card sidebar-cta"><h2>Prefer to call?</h2><a class="phone-big" href="tel:+18646192092">(864) 619-2092</a><p>Free phone consultation. Testing is arranged at your property.</p></section></aside></div></section>`;
     write(file, page({title, description, file, city, slug, service: type, body, faqs:[...(focused?.faqs || []), section.faq]}));
   }
 }
@@ -198,7 +201,7 @@ for (const type of Object.keys(labels)) {
   write(file, html);
 }
 
-let contact = read('contact.html').replace('We serve all of NC, SC, and parts of GA from this location.', 'Call to arrange testing at properties in our listed service areas across SC, NC, GA, and TN.');
+let contact = read('contact.html').replace('We serve all of NC, SC, and parts of GA from this location.', 'Check our <a href="/service-areas.html">service areas by state</a>, then call to arrange testing at your property.');
 const contacts = regionalContacts.map(c => `<div class="sidebar-card"><h3>${c.name} regional contact address</h3><p>${esc(c.address)}</p><p>Call to arrange property testing and confirm any visit to this address.</p></div>`).join('\n');
 contact = managed(contact, 'regional addresses', contacts, '</aside>');
 write('contact.html', contact);

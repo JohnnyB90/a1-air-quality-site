@@ -175,7 +175,7 @@ ${breadcrumbLD}
 <section class="content-section section-pad">
   <div class="container content-grid">
     <article class="content-main">
-      <p style="font-size:.9rem;color:var(--gray-600);margin-bottom:2rem;">${p.dateFormatted} · By A1 Air Quality Consultants</p>
+      <p style="font-size:.9rem;color:var(--gray-600);margin-bottom:2rem;">Published <time datetime="${p.dateISO}">${p.dateFormatted}</time> · By <a href="/about.html" rel="author">A1 Air Quality Consultants</a></p>
       <img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.title)}" style="width:100%;border-radius:12px;margin-bottom:2rem;" loading="lazy">
 
       ${p.bodyHtml}

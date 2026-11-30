@@ -18,6 +18,7 @@ module.exports = {
   'anderson-sc/indoor-air-quality': {
     description: 'Investigate recurring odors or indoor air concerns in an Anderson home, shop or workplace. Ask A1 which rooms to assess and when measurements would be useful.',
     coverageHeading: 'What Indoor Air Quality Testing Covers',
+    ctaHeading: 'Discuss Your Anderson Indoor Air Quality Project',
     faqs: [
       ['Can a single visit document an intermittent indoor air concern?', 'A visit documents the rooms and conditions assessed at that time. If an odor occurs only when a workshop is operating, note the activity, the affected rooms and how long the odor lasts. Share that record before booking. Ask whether a visit during the activity or measurements over a longer period would answer your question, and confirm the locations and duration included in the quote.']
     ]
@@ -100,7 +101,7 @@ module.exports = {
   },
   'greer-sc/indoor-air-quality': {
     description: 'Indoor air quality testing in Greer, SC for homes and businesses. Get independent advice on recurring odors and findings you can share with a contractor.',
-    heading: 'Which indoor air quality services does A1 offer in Greer?',
+    heading: 'Indoor Air Quality Services for Greer Homes and Businesses',
     intro: 'If an indoor-air concern keeps returning, A1 can help you investigate the property before deciding what to change. We offer independent air quality testing and consultation in Greer, with the visit and selected tests based on your building and the question you need answered.',
     sections: [
       ['What to ask for in a home testing quote', '<p>Ask which rooms A1 would assess, which measurements are proposed and what the written report will cover. For a suspected chemical odor, ask which volatile organic compounds (VOCs) the proposed method can identify. A general air-quality reading does not measure every compound. <a href="/locations/greer-sc/radon-testing.html">Radon testing in Greer</a> uses a separate measurement.</p><p>If samples will go to a laboratory, ask how many are included in the price and whether the report will identify each sample location, explain the findings and record any areas that could not be assessed. The <a href="/blog/home-air-quality-testing-near-me-with-laboratory-analysis.html">guide to comparing laboratory testing proposals</a> shows how to compare those details before booking.</p>'],
@@ -181,6 +182,15 @@ module.exports = {
       url: 'https://www.epa.gov/sites/default/files/2016-12/documents/2016_a_citizens_guide_to_radon.pdf',
       label: 'EPA: radon testing conditions and follow-up (PDF)'
     }
+  },
+  'charlotte-nc/indoor-air-quality': {
+    description: 'Request indoor air quality testing for a Charlotte home or office. Learn how outdoor monitor readings, room use and building access can inform the visit.',
+    heading: 'Indoor air quality testing for a Charlotte home or workplace',
+    intro: 'Start with the room where you notice the issue. Tell A1 when the odor or dust appears, whether it changes in another room, and whether you rent or control the space. Those details help determine where a visit or sample could answer your question.',
+    sections: [
+      ['What can the Charlotte air quality index tell me?', '<p><a href="https://airquality.mecknc.gov/data">Mecklenburg County’s air quality monitors</a> measure outdoor pollution. The county’s current index reflects ozone or particle pollution at its monitoring sites. It can help you put a smoky or hazy day in context. It cannot tell you what was in a particular bedroom, classroom or office.</p><p>If the issue seems worse on certain days, note the date, the room, and whether windows were open or the ventilation was running. Share these observations when you discuss what an indoor visit should cover.</p>'],
+      ['What if the concern is limited to one tenant suite?', '<p>Identify the suite, floor and affected rooms. Record nearby work separately from what you actually observed inside. If the question involves a shared hallway or air system, ask the building manager which areas can be accessed. Have the quote identify which rooms are included and which will remain outside the report.</p>']
+    ]
   },
   'athens-ga/commercial-industrial': {
     description: 'Commercial environmental testing in Athens, GA for offices, rental properties and renovation projects. Discuss air quality, mold and material testing with A1.',

@@ -11,7 +11,7 @@ sources:
     url: "https://www.epa.gov/mold/mold-testing-or-sampling"
 ---
 
-If you're looking for home air quality testing near you, ask each provider what sending a sample to a laboratory would help you decide. Two quotes can both say “air testing with lab analysis” and cover different rooms, different substances and different periods. Start by telling the provider who needs the findings and what you plan to do with them.
+A laboratory result describes the sample collected and the substances the chosen method can detect. Two quotes can both say “air testing with lab analysis” and cover different rooms, different substances and different periods. Start by telling the provider who needs the findings and what you plan to do with them.
 
 ## Explain the decision before comparing prices
 

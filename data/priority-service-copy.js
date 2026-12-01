@@ -2,6 +2,9 @@
 // These describe offered services, not claimed past jobs or unverified credentials.
 module.exports = {
   'greenville-sc/asbestos': {
+    faqs: [
+      ['How can I check who will inspect the materials and analyze any samples?', 'Ask for the inspector’s name and current South Carolina asbestos license number so you can verify the credential with the South Carolina Department of Environmental Services. If the inspection includes samples, ask which laboratory will analyze them, when to expect the written report and who will explain the results.']
+    ],
     coverageReference: {
       url: '/blog/do-i-need-asbestos-testing-before-renovation.html',
       label: 'South Carolina asbestos inspection guide for renovation projects'

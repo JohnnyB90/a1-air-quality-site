@@ -798,6 +798,7 @@ strong { font-weight: 600; }
   content: '';
   position: absolute;
   inset: 0;
+  pointer-events: none;
   background:
     radial-gradient(ellipse at 30% 50%, rgba(155,203,59,.08), transparent 60%),
     radial-gradient(ellipse at 80% 30%, rgba(155,203,59,.04), transparent 50%);

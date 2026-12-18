@@ -1,12 +1,12 @@
 # A1 Air Quality Consultants
 
-> Independent environmental testing and consultation. A1 does not sell remediation or removal services.
+> Independent environmental inspections and consultation. A1 does not sell remediation or removal services.
 
 ## Website
 [Website](https://a1airqualityconsultants.com/)
 
 ## About
-A1 Air Quality Consultants is based in Spartanburg, SC. We provide independent testing and consultation for mold, asbestos, lead, radon, and indoor air quality in listed communities across South Carolina, North Carolina, Georgia, and Tennessee.
+A1 Air Quality Consultants is based in Spartanburg, SC. We provide independent inspections for mold, asbestos, lead, radon and indoor air quality in listed communities across South Carolina, North Carolina, Georgia, and Tennessee.
 
 ## Credentials & Certifications
 - SCDES Licensed Building Consultant (South Carolina)
@@ -17,7 +17,7 @@ A1 Air Quality Consultants is based in Spartanburg, SC. We provide independent t
 - 25+ years of industry experience
 
 ## Key Differentiator
-A1 provides testing and consultation. If the findings call for cleanup or repairs, the customer can share the report with a separate contractor. The report brings together the building history, observations, and any measurements or laboratory results included in the agreed scope.
+A1 inspects properties and explains its findings. If the findings call for cleanup or repairs, the customer can share the report with a separate contractor. The report brings together the building history, observations, and any measurements or laboratory results included in the agreed scope.
 
 ## Contact
 - Phone: (864) 619-2092
@@ -26,7 +26,7 @@ A1 provides testing and consultation. If the findings call for cleanup or repair
 - Hours: Mon–Fri, 8 AM – 5 PM
 - Ask about sample-specific inspection and laboratory turnaround when requesting a quote.
 
-Service-area listings describe places the team travels to, not separate offices. Confirm current availability and the scope before booking.
+Service-area listings describe places the team travels to, not separate offices. Confirm the inspection scope and availability before booking.
 
 ## Main Pages
 - [Homepage](https://a1airqualityconsultants.com/)
@@ -41,15 +41,15 @@ Service-area listings describe places the team travels to, not separate offices.
 
 ## Services (Alphabetical)
 - [Air Monitoring for Abatement Projects](https://a1airqualityconsultants.com/services/asbestos-testing.html)
-- [Air Quality Testing](https://a1airqualityconsultants.com/services/indoor-air-quality-testing.html)
-- [Asbestos Testing & Inspection](https://a1airqualityconsultants.com/services/asbestos-testing.html)
-- [Commercial & Industrial Air Quality Testing](https://a1airqualityconsultants.com/services/commercial-industrial-testing.html)
-- [Lead Testing (surface, dust, paint chip, water)](https://a1airqualityconsultants.com/services/lead-testing.html)
-- [Mold Testing & Inspection](https://a1airqualityconsultants.com/services/mold-testing.html)
-- [Radon Testing](https://a1airqualityconsultants.com/services/radon-testing.html)
+- [Asbestos Inspections](https://a1airqualityconsultants.com/services/asbestos-testing.html)
+- [Commercial & Industrial Inspections](https://a1airqualityconsultants.com/services/commercial-industrial-testing.html)
+- [Indoor Air Quality Inspections](https://a1airqualityconsultants.com/services/indoor-air-quality-testing.html)
+- [Lead Inspections (paint, dust and water)](https://a1airqualityconsultants.com/services/lead-testing.html)
+- [Mold Inspections](https://a1airqualityconsultants.com/services/mold-testing.html)
+- [Radon Inspections](https://a1airqualityconsultants.com/services/radon-testing.html)
 
 ## Service Areas
-A1 serves the listed communities in South Carolina, North Carolina, Georgia, and Tennessee. Confirm availability, travel arrangements, and the testing scope for your property. City pages describe service areas, not separate offices.
+A1 serves the listed communities in South Carolina, North Carolina, Georgia, and Tennessee. Confirm availability, travel arrangements and the inspection scope for your property. The city directory lists service areas. See the contact page for office details.
 
 ## Location Pages
 - [Aiken, SC](https://a1airqualityconsultants.com/locations/aiken-sc.html)
@@ -145,6 +145,9 @@ A1 serves the listed communities in South Carolina, North Carolina, Georgia, and
 - [Woodstock, GA](https://a1airqualityconsultants.com/locations/woodstock-ga.html)
 
 ## Resources & Blog Articles
+
+- [**When to Test Indoor Air for Combustion Pollutants at Home** (Dec 2026)](https://a1airqualityconsultants.com/blog/when-to-test-indoor-air-for-combustion-related-pollutants.html)
+  Explains the roles of an indoor air inspector and a heating contractor when a homeowner has questions about combustion pollutants.
 
 - [**Commercial Indoor Air Quality Testing: Requirements and Best Practices** (Mar 2026)](https://a1airqualityconsultants.com/blog/commercial-indoor-air-quality-testing-requirements.html)
   How to define a workplace air-quality question, check which project requirements apply, arrange access, and interpret the report.

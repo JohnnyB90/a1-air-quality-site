@@ -1,9 +1,16 @@
 ---
-title: "Hiring a Home Air Quality Tester When You Need Laboratory Analysis"
-description: "Compare home air testing proposals by the question, sample locations, lab method and written report. See what to confirm before booking a local inspection."
+title: "How to Compare Home Air Inspection Quotes With Lab Analysis"
+description: "Compare a visit-only quote with one that includes lab analysis. Check sample locations, fees and the written findings before booking a home air inspection."
 date: "2026-11-30"
 image: "/images/blog/whatisindoorairqualitytesting-720.webp"
 imageAlt: "Equipment used to measure indoor air quality"
+faqs:
+  - question: "Does a home air quality inspection always include lab analysis?"
+    answer: "Check the written scope. A site visit may cover observations and readings only. If a proposal includes samples, ask which lab fees and written findings the quoted price covers."
+  - question: "What should I ask if the quote allows just one sample?"
+    answer: "Ask which room the inspector would choose and why. If you are concerned about a second room, ask whether inspecting it would change the sampling plan and what the added work would cost."
+  - question: "What can I send before the visit?"
+    answer: "Send a short timeline, the affected rooms and any previous results. If someone else needs the report, include their written instructions and deadline."
 sources:
   - title: "EPA guidance on indoor air pollution monitors"
     url: "https://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality"
@@ -11,13 +18,28 @@ sources:
     url: "https://www.epa.gov/mold/mold-testing-or-sampling"
 ---
 
-A laboratory result describes the sample collected and the substances the chosen method can detect. Two quotes can both say “air testing with lab analysis” and cover different rooms, different substances and different periods. Start by telling the provider who needs the findings and what you plan to do with them.
+**Ask each provider what you will have in hand after the visit.** A site visit can document conditions in a room. A laboratory result describes a particular sample and the substances the method can detect. If both quotes use the words “air quality inspection,” compare what each provider will inspect, measure and report.
+
+## Compare two quotes for the same home
+
+Imagine a homeowner in Greer, South Carolina, who notices an odor in two bedrooms after new flooring goes in. These examples illustrate possible scopes. They are not A1 service packages.
+
+- **Quote A covers a visit.** The inspector would walk through both rooms, discuss when the odor occurs and document readings. Ask which readings you will receive and whether the price includes a written summary.
+- **Quote B includes laboratory analysis.** The proposal allows one sample from one bedroom. Ask why the inspector chose that room, which compounds the lab would look for and whether the price includes interpreting the result. One bedroom sample cannot describe the other bedroom.
+
+Before comparing totals, ask both providers to price the same visit and report. Then ask for the additional cost of any recommended samples. If the inspector advises against sampling, ask what the visit alone can establish.
+
+## A question to send with your quote request
+
+*“The odor began in two bedrooms after the floors were replaced. Could you list what you would check in each room, explain whether you would collect a sample and show the price with and without lab work? Please include the date we could expect a written explanation.”*
+
+Replace the example with your rooms, dates and observations. Review the [Greer home air inspection page](/locations/greer-sc/indoor-air-quality-testing.html) for local details or [request a consultation](/contact.html) for your property.
 
 ## Explain the decision before comparing prices
 
-Suppose an odor began after flooring was installed in one bedroom. Tell the inspector when the installation finished, when the odor is noticeable and whether the room was occupied or ventilated. Ask whether product information or an inspection would narrow the question before you pay to test for individual compounds. A total reading from a monitor and a laboratory report listing individual compounds answer different questions. Neither establishes which product caused the odor on its own.
+For an odor after new flooring, share the installation date and any product information. Describe when you notice it and what changes when the rooms are in use. The [EPA explains what consumer monitors can detect](https://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality). A monitor that measures only particles cannot tell you which gas is present. If you already have readings, see [what to save from a home monitor](/blog/diy-vs-professional-air-quality-testing.html).
 
-A water-stained ceiling after a leak calls for a different conversation. Describe the moisture history, visible damage and repairs. EPA says sampling is usually unnecessary where mold growth is visible. Ask what decision the proposed sample would change. Never disturb a suspect building material to prepare a sample yourself.
+A water-stained ceiling after a leak calls for a different conversation. Describe the moisture history, visible damage and repairs. [EPA guidance on mold sampling](https://www.epa.gov/mold/mold-testing-or-sampling) explains why visible mold usually does not need sampling. Ask what decision the proposed sample would change. Never disturb a suspect building material to prepare a sample yourself.
 
 ## Ask what the written proposal includes
 
@@ -32,4 +54,4 @@ Look for a sample identifier linked to a room, a collection time, a method and a
 
 ## Request a local consultation
 
-A1 lists communities in South Carolina, North Carolina, Georgia and Tennessee in its [service-area directory](/service-areas.html). See the local testing information for [Greenville, SC](/locations/greenville-sc/indoor-air-quality-testing.html) or [Athens, GA](/locations/athens-ga/indoor-air-quality-testing.html), or find your community in the directory. For a consultation about [indoor air quality testing](/services/indoor-air-quality-testing.html), share the property location, rooms affected, recent work, relevant deadlines and any previous reports. When requesting a callback, give a time when you can discuss the property. Ask A1 to confirm the visit date, when samples would reach the lab and when you could expect the interpreted report before booking.
+A1 lists communities in South Carolina, North Carolina, Georgia and Tennessee in its [service-area directory](/service-areas.html). See the inspection information for [Greenville, SC](/locations/greenville-sc/indoor-air-quality-testing.html), [Charlotte, NC](/locations/charlotte-nc/indoor-air-quality-testing.html) or [Athens, GA](/locations/athens-ga/indoor-air-quality-testing.html). When you ask A1 about an [independent indoor air quality inspection](/services/indoor-air-quality-testing.html), include the property location, rooms affected, recent work, relevant deadlines and any previous reports.

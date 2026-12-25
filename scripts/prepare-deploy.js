@@ -18,7 +18,7 @@ function copy(file) {
   fs.mkdirSync(path.dirname(destination), {recursive: true});
   fs.copyFileSync(path.join(ROOT, file), destination);
 }
-for (const file of [...publicFiles(), '_redirects', 'robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg']) copy(file);
+for (const file of [...publicFiles(), '_redirects', 'robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg', 'hero.png']) copy(file);
 for (const directory of ['css', 'js', 'fonts', 'images', 'downloads', 'admin']) {
   fs.cpSync(path.join(ROOT, directory), path.join(DEST, directory), {recursive: true});
 }

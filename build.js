@@ -8,6 +8,7 @@ const BLOG_OUTPUT_DIR = path.join(__dirname, 'blog');
 const RESOURCES_HTML = path.join(__dirname, 'resources.html');
 const SITEMAP_XML = path.join(__dirname, 'sitemap.xml');
 const SITE_URL = 'https://a1airqualityconsultants.com';
+const pageUpdates = require('./site.config.json').pageUpdated || {};
 
 // Exit cleanly if no blog-content directory or no markdown files
 if (!fs.existsSync(BLOG_CONTENT_DIR)) {
@@ -40,7 +41,23 @@ for (const file of mdFiles) {
   });
   const dateISO = dateObj.toISOString().split('T')[0];
 
-  const post = { ...data, slug, bodyHtml, dateFormatted, dateISO };
+  const revision = pageUpdates[`blog/${slug}.html`];
+  let revisedISO;
+  let revisionLabel = '';
+  if (revision) {
+    const revisionDate = new Date(revision + 'T00:00:00Z');
+    if (revisionDate.toISOString().slice(0, 10) !== revision || revision < dateISO) {
+      throw new Error('Invalid revision date for ' + slug);
+    }
+    if (revision > dateISO) {
+      revisedISO = revision;
+      const label = revisionDate.toLocaleDateString('en-US', {
+        year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'
+      });
+      revisionLabel = ` · Updated <time datetime="${revisedISO}">${label}</time>`;
+    }
+  }
+  const post = { ...data, slug, bodyHtml, dateFormatted, dateISO, revisedISO, revisionLabel };
   posts.push(post);
 
   const html = buildBlogPage(post);
@@ -75,6 +92,7 @@ function buildBlogPage(p) {
     headline: p.title,
     description: p.description,
     datePublished: p.dateISO,
+    dateModified: p.revisedISO,
     author: { "@type": "Organization", name: "A1 Air Quality Consultants", url: `${SITE_URL}/about.html` },
     publisher: {
       "@type": "Organization",
@@ -175,7 +193,7 @@ ${breadcrumbLD}
 <section class="content-section section-pad">
   <div class="container content-grid">
     <article class="content-main">
-      <p style="font-size:.9rem;color:var(--gray-600);margin-bottom:2rem;">Published <time datetime="${p.dateISO}">${p.dateFormatted}</time> · By <a href="/about.html" rel="author">A1 Air Quality Consultants</a></p>
+      <p style="font-size:.9rem;color:var(--gray-600);margin-bottom:2rem;">Published <time datetime="${p.dateISO}">${p.dateFormatted}</time>${p.revisionLabel} · By <a href="/about.html" rel="author">A1 Air Quality Consultants</a></p>
       <img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.title)}" style="width:100%;border-radius:12px;margin-bottom:2rem;" loading="lazy">
 
       ${p.bodyHtml}
@@ -300,7 +318,7 @@ function updateSitemap(posts) {
 
   const newEntries = posts.map(p => `  <url>
     <loc>${SITE_URL}/blog/${p.slug}.html</loc>
-    <lastmod>${p.dateISO}</lastmod>
+    <lastmod>${p.revisedISO || p.dateISO}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>`).join('\n');

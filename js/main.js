@@ -107,8 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --- Smooth scroll for anchor links --- */
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-      // Preserve native fragment navigation so the skip link also moves keyboard focus.
-      if (this.classList.contains('skip-link')) return;
+      // Keep browser focus and history for skip links and opt-in form jumps.
+      if (this.classList.contains('skip-link') || this.hasAttribute('data-native-fragment')) return;
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
         e.preventDefault();

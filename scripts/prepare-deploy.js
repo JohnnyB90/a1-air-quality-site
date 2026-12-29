@@ -23,4 +23,17 @@ for (const directory of ['css', 'js', 'fonts', 'images', 'downloads', 'admin']) 
   fs.cpSync(path.join(ROOT, directory), path.join(DEST, directory), {recursive: true});
 }
 require('./build-resource-index')(DEST, require('../data/service-articles'));
+// Apply to published copies only. The source contact page doubles as a template.
+for (const file of ['contact.html', 'about.html']) {
+  const target = path.join(DEST, file);
+  const page = fs.readFileSync(target, 'utf8');
+  if (file === 'contact.html' && !page.includes('id="request-testing"')) {
+    throw new Error('Contact form heading is missing.');
+  }
+  const linked = page.replace(/href="\/contact\.html"(?= class="(?:btn |sticky-btn ))/g,
+    file === 'contact.html'
+      ? 'href="#request-testing" data-native-fragment'
+      : 'href="/contact.html#request-testing"');
+  fs.writeFileSync(target, linked);
+}
 console.log(`Prepared dist with ${publicFiles().length} public pages, website assets, downloads and CMS access.`);
